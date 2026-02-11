@@ -1,0 +1,186 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.light {
+  background: #f8f9fc;
+  color: #333;
+}
+
+body.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+/* ================= HERO (PARALLAX) ================= */
+.hero {
+  height: 100vh;
+  background-image: url('https://marketplace.canva.com/EAFZDia7G8A/1/0/1600w/canva-pink-purple-gradient-aesthetic-motivational-quote-desktop-wallpaper-XSL-CtMKgjg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  color: black
+}
+
+/* dark overlay */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero h1 {
+  position: relative;
+  z-index: 2;
+}
+.video-section video {
+  width: 100%;
+  max-width: 800px;
+}
+/* ================= SIDEBAR ================= */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100%;
+  backdrop-filter: blur(15px);
+  background: rgba(0,0,0,0.8);
+  padding-top: 70px;
+  transition: 0.4s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.1);
+  padding-left: 35px;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.hamburger {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 1100;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.hamburger:hover {
+  transform: rotate(90deg);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  padding: 100px 10%;
+  min-height: 100vh;
+  transition: background 0.4s ease;
+}
+
+.about,
+.projects,
+.video-section,
+.skills,
+.contact {
+  border-radius: 20px;
+  margin: 40px 0;
+  padding: 60px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about { background: rgb(241, 152, 246); }
+.projects { background: rgb(241, 139, 247); }
+.video-section { background:rgb(242, 134, 248); text-align: center; }
+.skills { background: rgb(236, 138, 241); }
+.contact { background: rgb(234, 99, 241); }
+
+/* ================= PROJECT HOVER ================= */
+.project-card {
+  background: white;
+  padding: 25px;
+  margin: 15px;
+  border-radius: 15px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* ================= VIDEO ================= */
+video {
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+video:hover {
+  transform: scale(1.02);
+}
+
+/* ================= REVEAL ANIMATION ================= */
+.hidden {
+  opacity: 0;
+  transform: translateY(60px) scale(0.95);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  section {
+    padding: 80px 5%;
+  }
+
+  .project-card {
+    display: block; 
+    width: 100%;
+  }
+
+  .hero {
+    font-size: 32px;
+  }
+}

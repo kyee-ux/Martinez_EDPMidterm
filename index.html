@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event-Driven Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light">
+
+<!-- HAMBURGER -->
+<div class="hamburger">☰</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <a href="#hero">Hero</a>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#video">Featured Video</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  My Portfolio
+</section>
+
+<!-- ABOUT -->
+<section class="about hidden" id="about">
+  <h1>About</h1>
+  <p>This section appears using IntersectionObserver.</p>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects hidden" id="projects">
+  <h1>Projects</h1>
+  <div class="project-card">Project 1</div>
+  <div class="project-card">Project 2</div>
+  <div class="project-card">Project 3</div>
+</section>
+
+<!-- FEATURED VIDEO -->
+<section class="video-section hidden" id="video">
+  <h1>Featured Video</h1>
+
+  <video id="myVideo" width="500" muted controls>
+    <source src="media/ale.mp4" type="video/mp4">
+  </video>
+
+  <p>Status: <span id="status">Paused</span></p>
+  <p>Volume: <span id="volume">100%</span></p>
+
+  <div id="log" style="height:150px; overflow:auto; border:1px solid #ccc; padding:10px; margin-top:10px;">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills hidden" id="skills">
+  <h1>Skills</h1>
+  <p>HTML, CSS, JavaScript</p>
+  <p>Still learning of some.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact hidden" id="contact">
+  <h1>Contact</h1>
+  <p>Email: kyle0232005@gmail.com</p>
+   <p>Contact no. 0994969435</p>
+    <p>Facebook: Justine Kyle Martinez</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
